@@ -20,6 +20,7 @@ Upon receiving preprepare message
 void ReplicaImp::onMessage(PrePrepareMsg* msg) {
     LOG_INFO_F(GL, "Node %d received PrePrepareMsg from node %d for seqNumber %" PRId64 " (size=%d)",
     sendPartialProof(seqNumInfo);
+    LOG_INFO_F("Size of received preprepare message is ", sizeof(msg));
 }
 ```
 Transaction execution
